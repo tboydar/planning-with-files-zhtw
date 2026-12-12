@@ -1,5 +1,7 @@
 # Planning with Files | 用檔案做規劃
 
+> **正體中文導讀**　這份 [Planning with Files](https://github.com/OthmanAdi/planning-with-files) 分支在 README 加入中英對照及 Mermaid 圖解。以下範本保留英文，可依序查看[任務計畫](skills/planning-with-files/templates/task_plan.md)、[研究發現](skills/planning-with-files/templates/findings.md)和[工作日誌](skills/planning-with-files/templates/progress.md)。安裝指令沿用上游專案。
+
 > **Work like Manus** — the AI agent company Meta acquired for **$2 billion**.
 >
 > **像 Manus 一樣工作** — 這家 AI agent 公司被 Meta 以 **20 億美元**收購。
