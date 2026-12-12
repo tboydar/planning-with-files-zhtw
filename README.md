@@ -365,6 +365,18 @@ Invoke with | 呼叫方式：
 
 See [docs/quickstart.md](docs/quickstart.md) for the full 5-step guide. | 完整 5 步指南請見 [docs/quickstart.md](docs/quickstart.md)。
 
+## Fork exercise · Resume a CSV review | 本分支練習 · 接手資料核對
+
+A CSV has 105 data rows and 102 distinct order IDs. Can the next session tell whether three rows should be removed? 練習交接時，先看下一位讀者能不能分清楚觀察結果和待決問題。
+
+| File / 檔案 | Example entry / 記錄範例 |
+| --- | --- |
+| [task_plan.md](skills/planning-with-files/templates/task_plan.md) | Current Phase — 核對一列代表訂單或品項，暫緩刪除重複列。 |
+| [findings.md](skills/planning-with-files/templates/findings.md) | Research Findings — 不含標題共 105 列，訂單編號有 102 種。相差 3 列，仍可能是同一訂單的不同品項。 |
+| [progress.md](skills/planning-with-files/templates/progress.md) | Test Results — 已核對列數與編號數，尚未檢查品項編號。下一步比對訂單與品項的組合。 |
+
+On restart, ask which test is still missing. 若接手者直接刪除三列，請回頭檢查計畫是否寫清楚判定重複的依據。可延伸閱讀 [Anthropic 的跨工作階段設計](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)，了解進度紀錄如何協助下一次工作接續。
+
 ## Benchmark Results | 基準測試結果
 
 Formally evaluated using Anthropic's [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) framework (v2.22.0). 10 parallel subagents, 5 task types, 30 objectively verifiable assertions, 3 blind A/B comparisons.
